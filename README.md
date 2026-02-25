@@ -12,7 +12,7 @@ The agent is deployed at: [https://revrag-2nec4j.sandbox.livekit.io/](https://re
 - **Clone & sync dependencies:**
 
 ```bash
-git clone [<repo-url>](https://github.com/alhassan069/voiceAgent.git)
+git clone https://github.com/alhassan069/voiceAgent.git
 cd voiceAgent
 uv sync
 ```
